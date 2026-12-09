@@ -5,16 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="color-scheme" content="light dark">
-<title>Prévia ODONTO SPACE · Instagram</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<title>ODONTO SPACE (@clinicaodontospace) · prévia</title>
 <style>
 /* Layout: perfil no padrão do Instagram (cabeçalho, destaques de Stories, grade 3 colunas, aba Reels e aba Feed), com Aprovar, Pedir ajuste e Baixar em cada peça. */
 :root{
   --bg:#FFFFFF; --fg:#121212; --muted:#737373; --line:#DBDBDB; --soft:#EFEFEF;
   --brand:#0E4D56; --ok:#1B7A47; --ok-fg:#fff; --adj:#B7791F; --adj-fg:#fff; --dl:#0E4D56; --dl-fg:#fff; --ring:#0E4D56;
   --page:#E9EEEF;
-  --font:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#000; --fg:#F5F5F5; --muted:#A8A8A8; --line:#262626; --soft:#1C1C1C; --brand:#7FC6CF; --ring:#7FC6CF;
@@ -26,45 +24,52 @@ body{margin:0;background:var(--page);color:var(--fg);font:400 14px/1.45 var(--fo
 img,video{display:block;max-width:100%}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
 a{color:inherit}
-.app{max-width:935px;margin:0 auto;background:var(--bg);min-height:100dvh}
+.app{max-width:480px;padding-bottom:calc(50px + env(safe-area-inset-bottom));margin:0 auto;background:var(--bg);min-height:100dvh}
 @media(min-width:760px){.app{box-shadow:0 0 0 1px var(--line)}}
 
 /* topo e perfil */
-.bar{display:flex;align-items:center;justify-content:center;padding:max(10px,env(safe-area-inset-top)) 16px 10px;font-weight:600;font-size:16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:10}
-.prof{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;padding:18px max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left))}
-.av{width:78px;height:78px;border-radius:50%;padding:3px;background:conic-gradient(var(--ring),#A8DCD1,var(--ring));display:grid;place-items:center}
-.av i{width:100%;height:100%;border-radius:50%;background:#DCEFF2;display:grid;place-items:center;border:3px solid var(--bg)}
-.av img{width:34px}
-@media(min-width:760px){.av{width:130px;height:130px}.av img{width:56px}.prof{gap:6px 40px;padding-top:30px}}
-.stats{display:flex;gap:24px;font-size:14px}
-.stats b{display:block;font-size:16px;font-weight:700}
-.stats span{color:var(--fg)}
-.bio{grid-column:1/-1;font-size:14px;white-space:pre-line}
-.bio b{display:block;font-weight:600}
-.bio small{display:block;color:var(--muted);font-size:13px}
-.hl{display:flex;gap:18px;overflow-x:auto;padding:12px max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left));scrollbar-width:none}
+.bar{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:max(4px,env(safe-area-inset-top)) 4px 4px;position:sticky;top:0;background:var(--bg);z-index:10}
+.bar b{font-size:16px;font-weight:700;text-align:center;line-height:1.2}
+.bar b small{display:block;font-size:10px;font-weight:500;color:var(--muted)}
+.prof{padding:6px 16px 0}
+.top{display:flex;align-items:center;gap:20px}
+.av{flex:none;width:86px;height:86px;border-radius:50%;padding:2.5px;background:linear-gradient(45deg,#F9B233,#E8506A 55%,#A436B0)}
+.av img{width:100%;height:100%;border-radius:50%;border:3px solid var(--bg);background:#fff;object-fit:cover}
+.rt{min-width:0;flex:1}
+.nm{font-size:13px;font-weight:600;line-height:1.3;margin-bottom:6px}
+.stats{display:flex;justify-content:space-between;max-width:260px;font-size:13px;line-height:1.25}
+.stats b{display:block;font-size:16px;font-weight:600}
+.bio{font-size:14px;line-height:1.35;padding-top:10px}
+.bio .cat,.bio .end{color:var(--muted)}
+.bio p{margin:0}
+.bio a{color:#00376B;font-weight:600;text-decoration:none}
+@media (prefers-color-scheme: dark){.bio a{color:#E0F1FF}}
+.pb{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:12px 0 2px}
+.pb button{background:var(--soft);border-radius:8px;min-height:34px;font-size:14px;font-weight:600}
+.hl{display:flex;gap:12px;overflow-x:auto;padding:12px 12px 10px;scrollbar-width:none}
 .hl::-webkit-scrollbar{display:none}
-.hi{flex:none;width:76px;text-align:center}
-.hi .c{width:68px;height:68px;margin:0 auto;border-radius:50%;padding:2.5px;background:conic-gradient(var(--ring),#A8DCD1,var(--ring))}
-.hi .c span{display:block;width:100%;height:100%;border-radius:50%;border:2.5px solid var(--bg);overflow:hidden;background:var(--soft)}
-.hi .c img{width:100%;height:100%;object-fit:cover}
-.hi small{display:block;margin-top:5px;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hi:focus-visible .c{outline:3px solid var(--fg);outline-offset:2px}
+.hi{flex:none;width:72px;text-align:center}
+.hi .c{width:68px;height:68px;margin:0 auto;border-radius:50%;padding:3px;border:1px solid var(--line)}
+.hi .c img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hi small{display:block;margin-top:4px;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* abas */
-.tabs{display:flex;border-top:1px solid var(--line);position:sticky;top:45px;background:var(--bg);z-index:9}
-@media(min-width:760px){.tabs{top:44px}}
-.tab{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;color:var(--muted);border-top:2px solid transparent;margin-top:-1px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
-.tab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.tab[aria-selected="true"]{color:var(--fg);border-top-color:var(--fg)}
-.chips{display:flex;gap:8px;padding:10px max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));overflow-x:auto;scrollbar-width:none}
-.chip{flex:none;border-radius:99px;background:var(--soft);padding:6px 14px;font-size:13px;font-weight:600;min-height:34px}
-.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.tabs{display:flex;border-top:1px solid var(--line);position:sticky;top:48px;background:var(--bg);z-index:9}
+.tab{flex:1;display:grid;place-items:center;min-height:44px;color:var(--muted);border-bottom:1.5px solid transparent}
+.tab svg,.nav svg,.bar svg,.rx svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--fg)}
+.nav{position:fixed;left:50%;translate:-50% 0;bottom:0;width:100%;max-width:480px;display:flex;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:20}
+.nav button{flex:1;display:grid;place-items:center;height:49px}
+.nav img{width:25px;height:25px;border-radius:50%;background:#fff;box-shadow:0 0 0 1.5px var(--fg)}
+.rx{display:flex;gap:14px;padding:8px 12px 0}
+.rx .sv1{margin-left:auto}
+.rx button[aria-pressed="true"] svg{fill:#FF3040;stroke:#FF3040}
+.toast{position:fixed;left:50%;translate:-50% 0;bottom:76px;z-index:80;background:#262626;color:#fff;font-size:13px;padding:9px 16px;border-radius:10px;width:max-content;max-width:90vw;text-align:center}
+.dt{padding:6px 14px 0;font-size:12px;color:var(--muted)}
 
 /* grade */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-@media(min-width:760px){.grid{gap:4px;padding:0 4px 4px}}
-.gi{all:unset;box-sizing:border-box;position:relative;display:block;aspect-ratio:4/5;background:var(--soft);cursor:pointer;overflow:hidden}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px}
+.gi{all:unset;box-sizing:border-box;position:relative;display:block;aspect-ratio:3/4;background:var(--soft);cursor:pointer;overflow:hidden}
 .grid.r .gi{aspect-ratio:9/16}
 .gi img{width:100%;height:100%;object-fit:cover}
 .gi:focus-visible{outline:3px solid var(--brand);outline-offset:-3px}
@@ -78,7 +83,7 @@ a{color:inherit}
 .post{border-bottom:1px solid var(--line);padding-bottom:14px}
 .ph{display:flex;align-items:center;gap:10px;padding:10px 14px}
 .ph .lg{width:34px;height:34px;border-radius:50%;background:#DCEFF2;display:grid;place-items:center;flex:none;box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--ring)}
-.ph .lg img{width:18px}
+.ph .lg img{width:100%;height:100%;border-radius:50%}
 .ph b{display:block;font-size:13px;line-height:1.2}
 .ph span{font-size:12px;color:var(--muted)}
 .tag{margin-left:auto;font-size:11px;font-weight:600;background:var(--soft);padding:3px 9px;border-radius:99px;color:var(--muted)}
@@ -121,7 +126,7 @@ a{color:inherit}
 .ib:disabled{opacity:.3;cursor:default}
 .ib svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .sh-b{flex:1;overflow-y:auto;overscroll-behavior:contain;padding-bottom:max(14px,env(safe-area-inset-bottom))}
-.sh-b .post{border:0}
+.sh-b .post{scroll-margin-top:0}
 
 /* stories */
 .st{position:fixed;inset:0;z-index:60;background:#000;display:flex;justify-content:center}
@@ -132,7 +137,7 @@ a{color:inherit}
 .pg i b{display:block;height:100%;width:0;background:#fff}
 .sth{display:flex;align-items:center;gap:10px;padding:2px 8px 6px 12px;flex:none;position:relative;z-index:3}
 .sth .lg{width:32px;height:32px;border-radius:50%;background:#DCEFF2;display:grid;place-items:center}
-.sth .lg img{width:17px}
+.sth .lg img{width:100%;height:100%;border-radius:50%}
 .sth b{font-size:13px;display:block;line-height:1.2}.sth span{font-size:12px;opacity:.8}
 .sth .ib{margin-left:auto;color:#fff}
 .sth .ib:hover{background:rgba(255,255,255,.15)}
@@ -145,36 +150,47 @@ a{color:inherit}
 </head>
 <body>
 <div class="app">
-  <div class="bar">clinicaodontospace</div>
+  <div class="bar"><button class="ib" data-x aria-label="Voltar"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><b>clinicaodontospace<small>prévia para aprovação</small></b><button class="ib" data-x aria-label="Opções"><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/></svg></button></div>
   <section class="prof">
-    <div class="av"><i><img src="img/logo.svg" alt="ODONTO SPACE"></i></div>
-    <div class="stats"><div><b id="n-posts">0</b><span>publicações</span></div><div><b id="n-stories">0</b><span>stories</span></div></div>
-    <div class="bio"><b>ODONTO SPACE</b><small>Clínica odontológica</small>Atendimento odontológico integrado: prevenção, função, estética e planejamento.
-📍 Rua Francisco Real, 1910 – Sala 201 – Bangu – Rio de Janeiro/RJ
-📲 WhatsApp (21) 99613-9234</div>
+    <div class="top">
+      <button class="av" id="av" aria-label="Ver stories"><img src="img/perfil/avatar.jpg" alt="ODONTO SPACE"></button>
+      <div class="rt"><div class="nm">ODONTO SPACE - Dentistas Especializados📍BANGÚ/ZONA OESTE - RJ</div>
+        <div class="stats"><div><b>524</b>posts</div><div><b>2.090</b>seguidores</div><div><b>916</b>seguindo</div></div></div>
+    </div>
+    <div class="bio"><p class="cat">Dentista e consultório odontológico</p>
+      <p>🦷 Sorrisos transformados com excelência! Ortodontia, Endodontia, Implantes e Prótese.</p>
+      <p>🗓 AGENDE SUA AVALIAÇÃO GRÁTIS AQUI! 👇🏽</p>
+      <p class="end">Rua Francisco Real, 1910 - Bangu, Rio de Janeiro, Rio de Janeiro 21810042</p>
+      <a href="https://clinicaodontospace.com.br" target="_blank" rel="noopener">🔗 clinicaodontospace.com.br</a></div>
+    <div class="pb"><button data-x>Seguindo</button><button data-x>Enviar mensagem</button></div>
   </section>
   <div class="hl" id="hl"></div>
   <nav class="tabs" role="tablist" id="tabs">
-    <button class="tab" role="tab" data-t="grid" aria-selected="true" aria-label="Publicações"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Grade</button>
-    <button class="tab" role="tab" data-t="reels" aria-selected="false" aria-label="Reels"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18M9 3l3 6M15 3l3 6"/><path d="M10 13.5v4l3.5-2z"/></svg>Reels</button>
-    <button class="tab" role="tab" data-t="feed" aria-selected="false" aria-label="Feed"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="8" rx="1"/><rect x="4" y="14" width="16" height="7" rx="1"/></svg>Feed</button>
+    <button class="tab" role="tab" data-t="grid" aria-selected="true" aria-label="Publicações"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18"/></svg></button>
+    <button class="tab" role="tab" data-t="reels" aria-selected="false" aria-label="Reels"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M10 9v6l5-3z"/></svg></button>
+    <button class="tab" role="tab" data-t="rep" aria-selected="false" aria-label="Reposts"><svg viewBox="0 0 24 24"><path d="M7 7h9a2 2 0 0 1 2 2v7M15 13l3 3 3-3M17 17H8a2 2 0 0 1-2-2V8M9 11L6 8l-3 3"/></svg></button>
+    <button class="tab" role="tab" data-t="tag" aria-selected="false" aria-label="Marcações"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><circle cx="12" cy="11" r="3"/><path d="M7 21c1-4 9-4 10 0"/></svg></button>
   </nav>
-  <div class="chips" id="chips"></div>
   <main id="view"></main>
 </div>
+<nav class="nav">
+  <button id="home" aria-label="Início"><svg viewBox="0 0 24 24"><path d="M4 10l8-7 8 7v11h-5v-6H9v6H4z"/></svg></button>
+  <button id="nreels" aria-label="Reels"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M10 9v6l5-3z"/></svg></button>
+  <button data-x aria-label="Mensagens"><svg viewBox="0 0 24 24"><path d="M21 4L3 10l7 3 3 7zM10 13l5-4"/></svg></button>
+  <button data-x aria-label="Pesquisar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button>
+  <button data-x aria-label="Perfil"><img src="img/perfil/avatar.jpg" alt=""></button>
+</nav>
+<div class="toast" id="toast" role="status" hidden></div>
 
-<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="Publicação">
-  <div class="sheet"><div class="sh-t"><span>Publicação</span><div>
-    <button class="ib" id="prev" aria-label="Publicação anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button class="ib" id="next" aria-label="Próxima publicação"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-    <button class="ib" id="close" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="Publicações">
+  <div class="sheet"><div class="bar"><button class="ib" id="close" aria-label="Voltar"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><b>Publicações<small>clinicaodontospace</small></b><span></span></div>
     <div class="sh-b" id="sh-b"></div></div>
 </div>
 
 <div class="st" id="st" hidden role="dialog" aria-modal="true" aria-label="Stories">
   <div class="stw">
     <div class="pg" id="pg"></div>
-    <div class="sth"><div class="lg"><img src="img/logo.svg" alt=""></div><div><b>clinicaodontospace</b><span id="st-d"></span></div>
+    <div class="sth"><div class="lg"><img src="img/perfil/avatar.jpg" alt=""></div><div><b>clinicaodontospace</b><span id="st-d"></span></div>
       <button class="ib" id="st-x" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sv" id="sv"><button class="z l" id="zl" aria-label="Story anterior"></button><button class="z r" id="zr" aria-label="Próximo story"></button></div>
     <div class="sacts"><a class="ab ok" id="s-ok" target="_blank" rel="noopener"></a><a class="ab ad" id="s-ad" target="_blank" rel="noopener"></a><a class="ab dl" id="s-dl"></a></div>
@@ -216,8 +232,9 @@ function postEl(it){
   if(vid) media=`<div class="md v"><video controls playsinline preload="none" poster="${it.poster}" src="${it.video}"></video></div>`;
   else if(many) media=`<div class="md f"><div class="car">${it.slides.map((s,k)=>`<img src="${s}" alt="Slide ${k+1} de ${it.slides.length}" loading="lazy">`).join('')}</div><span class="cn">1/${it.slides.length}</span><button class="nv l" aria-label="Slide anterior">${SV.l}</button><button class="nv r show" aria-label="Próximo slide">${SV.r}</button></div><div class="dots">${it.slides.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div>`;
   else media=`<div class="md f"><img class="one" src="${it.slides[0]}" alt="${esc(it.title)}" loading="lazy"></div>`;
-  const cap=it.caption?`<span class="ti">${TYPE[it.type]} · ${esc(it.title)}</span><div class="tx cl"><b>clinicaodontospace</b> ${esc(it.caption)}</div><button class="mo">mais</button>`:`<span class="ti">${TYPE[it.type]}</span><div class="tx">${esc(it.title)}</div>`;
-  el.innerHTML=`<div class="ph"><div class="lg"><img src="img/logo.svg" alt=""></div><div><b>clinicaodontospace</b><span>${dlong(it)}</span></div>${it.tag?`<span class="tag">${esc(it.tag)}</span>`:''}</div>${media}<div class="cp">${cap}</div><div class="acts">${actsHTML(it)}</div>`;
+  const cap=it.caption?`<div class="tx cl"><b>clinicaodontospace</b> ${esc(it.caption)}</div><button class="mo">mais</button>`:'';
+  el.innerHTML=`<div class="ph"><div class="lg"><img src="img/perfil/avatar.jpg" alt=""></div><div><b>clinicaodontospace</b></div></div>${media}<div class="rx"><button class="lk" aria-label="Curtir" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20S3 14.5 3 8.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.8C21 14.5 12 20 12 20z"/></svg></button><button data-x aria-label="Comentar"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 0-3.5 6.6L21 20l-1.3-4.2A8 8 0 0 0 20 12z"/></svg></button><button data-x aria-label="Compartilhar"><svg viewBox="0 0 24 24"><path d="M21 4L3 10l7 3 3 7zM10 13l5-4"/></svg></button><button class="sv1" data-x aria-label="Salvar"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button></div><div class="cp">${cap}</div><div class="dt">${dlong(it)}</div><div class="acts">${actsHTML(it)}</div>`;
+  el.querySelector('.lk').onclick=e=>{const k=e.currentTarget;k.setAttribute('aria-pressed',k.getAttribute('aria-pressed')!=='true')};
   const mo=el.querySelector('.mo');if(mo)mo.onclick=()=>{el.querySelector('.tx').classList.remove('cl');mo.remove()};
   if(many){const car=el.querySelector('.car'),dots=[...el.querySelectorAll('.dots i')],l=el.querySelector('.nv.l'),r=el.querySelector('.nv.r'),cn=el.querySelector('.cn');
     const pos=()=>Math.round(car.scrollLeft/car.clientWidth);
@@ -227,38 +244,39 @@ function postEl(it){
   return el}
 
 /* ---------- perfil ---------- */
-let tab='grid',month='all';
-$('n-posts').textContent=posts.length;$('n-stories').textContent=stories.length;
-const MON=[['all','Tudo'],['2026-12','Dezembro'],['2026-11','Novembro'],['2026-10','Outubro']];
-function renderChips(){$('chips').innerHTML=MON.map(([k,n])=>`<button class="chip" data-k="${k}" aria-pressed="${k===month}">${n}</button>`).join('');
-  $('chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{month=b.dataset.k;renderChips();renderView()})}
+let tab='grid';
+const MC=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+const REAIS=[['aparelho','Aparelho'],['equipe','Equipe'],['prevencao','Prevenção'],['clinica','Clínica'],['clareamento','Clareamento'],['comunicado','Comunicado'],['pacientes','Pacientes'],['criancas','Crianças'],['proteses','Próteses'],['localizacao','Localização'],['invisalign','Invusalign'],['implante','Implante']];
+let tt=null;
+function toast(m){const e=$('toast');e.textContent=m;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,2200)}
+document.addEventListener('click',e=>{if(e.target.closest('[data-x]'))toast('Disponível no perfil publicado. Aqui é a prévia para aprovação.')});
 function renderHL(){
   const grp={};stories.forEach(s=>{const k=s.date.slice(0,7);(grp[k]=grp[k]||[]).push(s)});
-  $('hl').innerHTML=Object.keys(grp).sort().reverse().map(k=>{const [y,m]=k.split('-').map(Number);const l=grp[k];
-    return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><span><img src="${l[0].poster}" alt=""></span></div><small>Stories ${MESES[m-1].slice(0,3)}</small></button>`}).join('');
-  $('hl').querySelectorAll('.hi').forEach(b=>b.onclick=()=>openStory(grp[b.dataset.k],0))}
-function filtered(list){return month==='all'?list:list.filter(i=>i.date.startsWith(month))}
-let feedN=0,io=null;
+  const meses=Object.keys(grp).sort().map(k=>{const m=Number(k.slice(5));
+    return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><img src="${grp[k][grp[k].length-1].poster}" alt=""></div><small>Stories ${MC[m-1]}</small></button>`}).join('');
+  $('hl').innerHTML=meses+REAIS.map(([f,n])=>`<button class="hi" data-x><div class="c"><img src="img/perfil/${f}.jpg" alt=""></div><small>${n}</small></button>`).join('');
+  $('hl').querySelectorAll('.hi[data-k]').forEach(b=>b.onclick=()=>openStory(stories,stories.findIndex(s=>s.date.startsWith(b.dataset.k))))}
 function renderView(){
-  if(io){io.disconnect();io=null}
   const v=$('view');v.innerHTML='';
-  let list=filtered(posts);if(tab==='reels')list=list.filter(i=>i.type==='reel');
-  if(!list.length){const m=MON.find(x=>x[0]===month)[1];v.innerHTML=`<div class="empty"><b>Nenhuma publicação${month==='all'?'':' em '+m.toLowerCase()}</b>${month==='2026-10'?'Nada por aqui ainda.':'Nada por aqui ainda.'}</div>`;return}
-  if(tab==='feed'){feedN=0;const wrap=document.createElement('div');v.appendChild(wrap);const sent=document.createElement('div');sent.id='more';v.appendChild(sent);
-    const more=()=>{list.slice(feedN,feedN+6).forEach(i=>wrap.appendChild(postEl(i)));feedN+=6;if(feedN>=list.length&&io){io.disconnect()}};
-    more();io=new IntersectionObserver(e=>{if(e[0].isIntersecting)more()},{rootMargin:'600px'});io.observe(sent);return}
+  let list=tab==='reels'?posts.filter(i=>i.type==='reel'):tab==='grid'?posts:[];
+  if(!list.length){v.innerHTML='<div class="empty"><b>Nada nesta prévia</b>Esta aba não faz parte da aprovação.</div>';return}
   const g=document.createElement('div');g.className='grid'+(tab==='reels'?' r':'');
-  g.innerHTML=list.map(i=>`<button class="gi" data-id="${i.id}" aria-label="${TYPE[i.type]}, ${dshort(i)}: ${esc(i.title)}"><img src="${i.poster}" alt="" loading="lazy">${i.slides.length>1?ICON.car:i.video?ICON.reel:''}<span class="ds">${dshort(i)}</span></button>`).join('');
+  g.innerHTML=list.map(i=>`<button class="gi" data-id="${i.id}" aria-label="${TYPE[i.type]}, ${dshort(i)}: ${esc(i.title)}"><img src="${i.poster}" alt="" loading="lazy">${i.slides.length>1?ICON.car:i.video?ICON.reel:''}</button>`).join('');
   g.querySelectorAll('.gi').forEach(b=>b.onclick=()=>openPost(b.dataset.id,list));v.appendChild(g)}
-$('tabs').querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;$('tabs').querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));renderView()});
+function setTab(t){tab=t;$('tabs').querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x.dataset.t===t));renderView()}
+$('tabs').querySelectorAll('.tab').forEach(b=>b.onclick=()=>setTab(b.dataset.t));
+$('home').onclick=()=>{setTab('grid');scrollTo({top:0,behavior:'smooth'})};
+$('nreels').onclick=()=>{setTab('reels');$('tabs').scrollIntoView({behavior:'smooth'})};
+$('av').onclick=()=>openStory(stories,0);
 
-/* ---------- visualizador de publicação ---------- */
-let curList=[],curI=-1,lastF=null;
-function openPost(id,list){curList=list;curI=list.findIndex(x=>x.id===id);showPost();if($('ov').hidden){lastF=document.activeElement;$('ov').hidden=false;document.body.style.overflow='hidden'}$('close').focus({preventScroll:true})}
-function showPost(){const b=$('sh-b');b.querySelectorAll('video').forEach(v=>v.pause());b.innerHTML='';b.appendChild(postEl(curList[curI]));b.scrollTop=0;
-  $('prev').disabled=curI<=0;$('next').disabled=curI>=curList.length-1}
+/* ---------- visualizador de publicações ---------- */
+let lastF=null;
+function openPost(id,list){const b=$('sh-b');b.innerHTML='';let alvo=null;
+  list.forEach(i=>{const el=postEl(i);if(i.id===id)alvo=el;b.appendChild(el)});
+  lastF=document.activeElement;$('ov').hidden=false;document.body.style.overflow='hidden';
+  b.scrollTop=alvo.offsetTop-b.offsetTop;$('close').focus({preventScroll:true})}
 function closePost(){document.querySelectorAll('#sh-b video').forEach(v=>v.pause());$('sh-b').innerHTML='';$('ov').hidden=true;document.body.style.overflow='';if(lastF)lastF.focus({preventScroll:true})}
-$('close').onclick=closePost;$('prev').onclick=()=>{if(curI>0){curI--;showPost()}};$('next').onclick=()=>{if(curI<curList.length-1){curI++;showPost()}};
+$('close').onclick=closePost;
 $('ov').addEventListener('click',e=>{if(e.target===$('ov'))closePost()});
 
 /* ---------- stories ---------- */
@@ -285,13 +303,8 @@ $('zr').onclick=nextStory;$('zl').onclick=prevStory;$('st-x').onclick=closeStory
 
 document.addEventListener('keydown',e=>{
   if(!$('st').hidden){if(e.key==='Escape')closeStory();else if(e.key==='ArrowRight')nextStory();else if(e.key==='ArrowLeft')prevStory();return}
-  if($('ov').hidden)return;
-  if(e.key==='Escape')closePost();
-  else if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&!e.target.closest('video')){const c=document.querySelector('#sh-b .car');
-    if(c&&e.key==='ArrowRight'&&c.scrollLeft<c.scrollWidth-c.clientWidth-5)c.scrollBy({left:c.clientWidth,behavior:'smooth'});
-    else if(c&&e.key==='ArrowLeft'&&c.scrollLeft>5)c.scrollBy({left:-c.clientWidth,behavior:'smooth'});
-    else if(e.key==='ArrowRight')$('next').click();else $('prev').click()}});
-renderHL();renderChips();renderView();
+  if(!$('ov').hidden&&e.key==='Escape')closePost()});
+renderHL();renderView();
 </script>
 </body>
 </html>

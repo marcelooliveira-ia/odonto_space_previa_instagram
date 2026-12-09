@@ -44,6 +44,9 @@ a{color:inherit}
 .bio p{margin:0}
 .bio a{color:#00376B;font-weight:600;text-decoration:none}
 @media (prefers-color-scheme: dark){.bio a{color:#E0F1FF}}
+.bmb{color:var(--muted);font-size:14px}
+.ln{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center}
+.ln button{font-size:14px;font-weight:600}
 .pb{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:12px 0 2px}
 .pb button{background:var(--soft);border-radius:8px;min-height:34px;font-size:14px;font-weight:600}
 .hl{display:flex;gap:12px;overflow-x:auto;padding:12px 12px 10px;scrollbar-width:none}
@@ -159,9 +162,9 @@ a{color:inherit}
     </div>
     <div class="bio"><p class="cat">Dentista e consultório odontológico</p>
       <p>🦷 Sorrisos transformados com excelência! Ortodontia, Endodontia, Implantes e Prótese.</p>
-      <p>🗓 AGENDE SUA AVALIAÇÃO GRÁTIS AQUI! 👇🏽</p>
+      <p>🗓 AGENDE SUA AVALIAÇÃO GRÁTIS<span id="bm">... <button class="bmb">mais</button></span><span id="br" hidden> AQUI! 👇🏽</span></p>
       <p class="end">Rua Francisco Real, 1910 - Bangu, Rio de Janeiro, Rio de Janeiro 21810042</p>
-      <a href="https://clinicaodontospace.com.br" target="_blank" rel="noopener">🔗 clinicaodontospace.com.br</a></div>
+      <p class="ln"><a href="https://clinicaodontospace.com.br" target="_blank" rel="noopener">🔗 clinicaodontospace.com.br</a> <button data-x><svg viewBox="0 0 24 24" style="width:14px;height:14px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:2.2"><circle cx="12" cy="12" r="4"/><path d="M16 8v5.500a2.500 2.500 0 0 0 5 0V12a9 9 0 1 0-4 7.500"/></svg> clinicaodontospace</button></p></div>
     <div class="pb"><button data-x>Seguindo</button><button data-x>Enviar mensagem</button></div>
   </section>
   <div class="hl" id="hl"></div>
@@ -252,7 +255,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-x]'))toast('Dis
 function renderHL(){
   const grp={};stories.forEach(s=>{const k=s.date.slice(0,7);(grp[k]=grp[k]||[]).push(s)});
   const meses=Object.keys(grp).sort().map(k=>{const m=Number(k.slice(5));
-    return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><img src="${grp[k][grp[k].length-1].poster}" alt=""></div><small>Stories ${MC[m-1]}</small></button>`}).join('');
+    return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><img src="${(grp[k].find(s=>s.id==='2026-11-19_story_bruxismo')||grp[k][grp[k].length-1]).poster}" alt=""></div><small>Stories ${MC[m-1]}</small></button>`}).join('');
   $('hl').innerHTML=meses;
   $('hl').querySelectorAll('.hi[data-k]').forEach(b=>b.onclick=()=>openStory(stories,stories.findIndex(s=>s.date.startsWith(b.dataset.k))))}
 function renderView(){
@@ -266,6 +269,7 @@ function setTab(t){tab=t;$('tabs').querySelectorAll('.tab').forEach(x=>x.setAttr
 $('tabs').querySelectorAll('.tab').forEach(b=>b.onclick=()=>setTab(b.dataset.t));
 $('home').onclick=()=>{setTab('grid');scrollTo({top:0,behavior:'smooth'})};
 $('nreels').onclick=()=>{setTab('reels');$('tabs').scrollIntoView({behavior:'smooth'})};
+document.querySelector('.bmb').onclick=()=>{$('bm').hidden=true;$('br').hidden=false};
 $('av').onclick=()=>openStory(stories,0);
 
 /* ---------- visualizador de publicações ---------- */

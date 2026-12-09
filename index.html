@@ -46,9 +46,14 @@ a{color:inherit}
 @media (prefers-color-scheme: dark){.bio a{color:#E0F1FF}}
 .bmb{color:var(--muted);font-size:14px}
 .ln{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center}
-.ln button{font-size:14px;font-weight:600}
+.bio .ln a{color:#00376B}
+@media (prefers-color-scheme: dark){.bio .ln a{color:#E0F1FF}}
+.cp .tx a{color:#00376B;text-decoration:none}
+@media (prefers-color-scheme: dark){.cp .tx a{color:#E0F1FF}}
 .pb{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:12px 0 2px}
-.pb button{background:var(--soft);border-radius:8px;min-height:34px;font-size:14px;font-weight:600}
+.bio .end a{color:inherit;font-weight:400}
+.pb a{display:grid;place-items:center;text-decoration:none}
+.pb button,.pb a{background:var(--soft);border-radius:8px;min-height:34px;font-size:14px;font-weight:600}
 .hl{display:flex;gap:12px;overflow-x:auto;padding:12px 12px 10px;scrollbar-width:none}
 .hl::-webkit-scrollbar{display:none}
 .hi{flex:none;width:72px;text-align:center}
@@ -163,9 +168,9 @@ a{color:inherit}
     <div class="bio"><p class="cat">Dentista e consultório odontológico</p>
       <p>🦷 Sorrisos transformados com excelência! Ortodontia, Endodontia, Implantes e Prótese.</p>
       <p>🗓 AGENDE SUA AVALIAÇÃO GRÁTIS<span id="bm">... <button class="bmb">mais</button></span><span id="br" hidden> AQUI! 👇🏽</span></p>
-      <p class="end">Rua Francisco Real, 1910 - Bangu, Rio de Janeiro, Rio de Janeiro 21810042</p>
-      <p class="ln"><a href="https://clinicaodontospace.com.br" target="_blank" rel="noopener">🔗 clinicaodontospace.com.br</a> <button data-x><svg viewBox="0 0 24 24" style="width:14px;height:14px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:2.2"><circle cx="12" cy="12" r="4"/><path d="M16 8v5.500a2.500 2.500 0 0 0 5 0V12a9 9 0 1 0-4 7.500"/></svg> clinicaodontospace</button></p></div>
-    <div class="pb"><button data-x>Seguindo</button><button data-x>Enviar mensagem</button></div>
+      <p class="end"><a href="https://www.google.com/maps/search/?api=1&query=ODONTO%20SPACE%2C%20Rua%20Francisco%20Real%2C%201910%2C%20Bangu%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener">Rua Francisco Real, 1910 - Bangu, Rio de Janeiro, Rio de Janeiro 21810042</a></p>
+      <p class="ln"><a href="https://clinicaodontospace.com.br" target="_blank" rel="noopener">🔗 clinicaodontospace.com.br</a> <a href="https://www.threads.com/@clinicaodontospace" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="width:14px;height:14px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:2.2"><circle cx="12" cy="12" r="4"/><path d="M16 8v5.500a2.500 2.500 0 0 0 5 0V12a9 9 0 1 0-4 7.500"/></svg> clinicaodontospace</a></p></div>
+    <div class="pb"><button data-x>Seguindo</button><a href="https://ig.me/m/clinicaodontospace" target="_blank" rel="noopener">Enviar mensagem</a></div>
   </section>
   <div class="hl" id="hl"></div>
   <nav class="tabs" role="tablist" id="tabs">
@@ -225,6 +230,7 @@ const SV={ok:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>',a
 function wa(it,k){const nome=`${TYPE[it.type].toLowerCase()} "${it.title}" de ${dnum(it)}`;
   const t=k==='ok'?`Olá! Aprovei a peça ${nome} da ODONTO SPACE. Pode seguir com a publicação.`:`Olá! Quero pedir um ajuste na peça ${nome} da ODONTO SPACE: `;
   return `https://wa.me/${WA}?text=${encodeURIComponent(t)}`}
+const linkar=s=>s.replace(/https?:\/\/[^\s<]*[^\s<.,;:!?)]/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
 function actsHTML(it){return `<a class="ab ok" href="${wa(it,'ok')}" target="_blank" rel="noopener">${SV.ok}Aprovar</a><a class="ab ad" href="${wa(it,'ad')}" target="_blank" rel="noopener">${SV.ad}Pedir ajuste</a><a class="ab dl" href="${it.download}" download="${it.dlname}">${SV.dl}${DL[it.type]}</a>`}
 
 /* ---------- elemento de post (usado no Feed e no visualizador) ---------- */
@@ -235,7 +241,7 @@ function postEl(it){
   if(vid) media=`<div class="md v"><video controls playsinline preload="none" poster="${it.poster}" src="${it.video}"></video></div>`;
   else if(many) media=`<div class="md f"><div class="car">${it.slides.map((s,k)=>`<img src="${s}" alt="Slide ${k+1} de ${it.slides.length}" loading="lazy">`).join('')}</div><span class="cn">1/${it.slides.length}</span><button class="nv l" aria-label="Slide anterior">${SV.l}</button><button class="nv r show" aria-label="Próximo slide">${SV.r}</button></div><div class="dots">${it.slides.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div>`;
   else media=`<div class="md f"><img class="one" src="${it.slides[0]}" alt="${esc(it.title)}" loading="lazy"></div>`;
-  const cap=it.caption?`<div class="tx cl"><b>clinicaodontospace</b> ${esc(it.caption)}</div><button class="mo">mais</button>`:'';
+  const cap=it.caption?`<div class="tx cl"><b>clinicaodontospace</b> ${linkar(esc(it.caption))}</div><button class="mo">mais</button>`:'';
   el.innerHTML=`<div class="ph"><div class="lg"><img src="img/perfil/avatar.jpg" alt=""></div><div><b>clinicaodontospace</b></div></div>${media}<div class="rx"><button class="lk" aria-label="Curtir" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20S3 14.5 3 8.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.8C21 14.5 12 20 12 20z"/></svg></button><button data-x aria-label="Comentar"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 0-3.5 6.6L21 20l-1.3-4.2A8 8 0 0 0 20 12z"/></svg></button><button data-x aria-label="Compartilhar"><svg viewBox="0 0 24 24"><path d="M21 4L3 10l7 3 3 7zM10 13l5-4"/></svg></button><button class="sv1" data-x aria-label="Salvar"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button></div><div class="cp">${cap}</div><div class="dt">${dlong(it)}</div><div class="acts">${actsHTML(it)}</div>`;
   el.querySelector('.lk').onclick=e=>{const k=e.currentTarget;k.setAttribute('aria-pressed',k.getAttribute('aria-pressed')!=='true')};
   const mo=el.querySelector('.mo');if(mo)mo.onclick=()=>{el.querySelector('.tx').classList.remove('cl');mo.remove()};

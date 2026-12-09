@@ -246,7 +246,6 @@ function postEl(it){
 /* ---------- perfil ---------- */
 let tab='grid';
 const MC=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
-const REAIS=[['aparelho','Aparelho'],['equipe','Equipe'],['prevencao','Prevenção'],['clinica','Clínica'],['clareamento','Clareamento'],['comunicado','Comunicado'],['pacientes','Pacientes'],['criancas','Crianças'],['proteses','Próteses'],['localizacao','Localização'],['invisalign','Invusalign'],['implante','Implante']];
 let tt=null;
 function toast(m){const e=$('toast');e.textContent=m;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,2200)}
 document.addEventListener('click',e=>{if(e.target.closest('[data-x]'))toast('Disponível no perfil publicado. Aqui é a prévia para aprovação.')});
@@ -254,7 +253,7 @@ function renderHL(){
   const grp={};stories.forEach(s=>{const k=s.date.slice(0,7);(grp[k]=grp[k]||[]).push(s)});
   const meses=Object.keys(grp).sort().map(k=>{const m=Number(k.slice(5));
     return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><img src="${grp[k][grp[k].length-1].poster}" alt=""></div><small>Stories ${MC[m-1]}</small></button>`}).join('');
-  $('hl').innerHTML=meses+REAIS.map(([f,n])=>`<button class="hi" data-x><div class="c"><img src="img/perfil/${f}.jpg" alt=""></div><small>${n}</small></button>`).join('');
+  $('hl').innerHTML=meses;
   $('hl').querySelectorAll('.hi[data-k]').forEach(b=>b.onclick=()=>openStory(stories,stories.findIndex(s=>s.date.startsWith(b.dataset.k))))}
 function renderView(){
   const v=$('view');v.innerHTML='';

@@ -260,7 +260,7 @@ function toast(m){const e=$('toast');e.textContent=m;e.hidden=false;clearTimeout
 document.addEventListener('click',e=>{if(e.target.closest('[data-x]'))toast('Disponível no perfil publicado. Aqui é a prévia para aprovação.')});
 function renderHL(){
   const grp={};stories.forEach(s=>{const k=s.date.slice(0,7);(grp[k]=grp[k]||[]).push(s)});
-  const meses=Object.keys(grp).sort().map(k=>{const m=Number(k.slice(5));
+  const meses=Object.keys(grp).sort().reverse().map(k=>{const m=Number(k.slice(5));
     return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><img src="${(grp[k].find(s=>s.id==='2026-11-19_story_bruxismo')||grp[k][grp[k].length-1]).poster}" alt=""></div><small>Stories ${MC[m-1]}</small></button>`}).join('');
   $('hl').innerHTML=meses;
   $('hl').querySelectorAll('.hi[data-k]').forEach(b=>b.onclick=()=>openStory(stories,stories.findIndex(s=>s.date.startsWith(b.dataset.k))))}

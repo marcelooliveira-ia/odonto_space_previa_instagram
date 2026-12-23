@@ -217,7 +217,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const cmp=(a,b)=>a.date===b.date?(a.time||'').localeCompare(b.time||''):(a.date<b.date?-1:1);
 const asc=ITEMS.slice().sort(cmp);
 const posts=asc.filter(i=>i.type!=='story').reverse();      // mais novo primeiro, como no Instagram
-const stories=asc.filter(i=>i.type==='story');
+const stories=asc.filter(i=>i.type==='story').reverse();   // mais novo primeiro
 const P=i=>{const [y,m,d]=i.date.split('-').map(Number);return {y,m,d,wd:new Date(y,m-1,d).getDay()}};
 const dlong=i=>{const p=P(i);return `${p.d} de ${MESES[p.m-1]} de ${p.y}`+(i.time?` · ${i.time}`:'')};
 const dshort=i=>{const p=P(i);return `${WD[p.wd]}, ${String(p.d).padStart(2,'0')}/${String(p.m).padStart(2,'0')}`+(i.time?` · ${i.time}`:'')};
@@ -266,7 +266,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-x]'))toast('Dis
 function renderHL(){
   const grp={};stories.forEach(s=>{const k=s.date.slice(0,7);(grp[k]=grp[k]||[]).push(s)});
   const meses=Object.keys(grp).sort().reverse().map(k=>{const m=Number(k.slice(5));
-    return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><img src="${(grp[k].find(s=>s.id==='2026-11-19_story_bruxismo')||grp[k][grp[k].length-1]).poster}" alt=""></div><small>Stories ${MC[m-1]}</small></button>`}).join('');
+    return `<button class="hi" data-k="${k}" aria-label="Stories de ${MESES[m-1]}"><div class="c"><img src="${(grp[k].find(s=>s.id==='2026-11-19_story_bruxismo')||grp[k][0]).poster}" alt=""></div><small>Stories ${MC[m-1]}</small></button>`}).join('');
   $('hl').innerHTML=meses;
   $('hl').querySelectorAll('.hi[data-k]').forEach(b=>b.onclick=()=>openStory(stories,stories.findIndex(s=>s.date.startsWith(b.dataset.k))))}
 function renderView(){
